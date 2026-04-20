@@ -1,0 +1,389 @@
+@import "tailwindcss";
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #F9FAFB;
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;
+}
+
+.app-header {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #E5E7EB;
+  padding: 0 1.5rem;
+}
+
+.header-content {
+  max-width: 40rem;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 56px;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.brand-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background-color: #059669;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #1F2937;
+  letter-spacing: 0.02em;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background-color: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.card-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1F2937;
+  margin: 0 0 0.25rem 0;
+}
+
+.card-subtitle {
+  font-size: 0.85rem;
+  color: #9CA3AF;
+  margin: 0;
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.4rem;
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.875rem;
+  color: #1F2937;
+  background-color: #FFFFFF;
+  border: 1px solid #D1D5DB;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+}
+
+.form-input::placeholder {
+  color: #9CA3AF;
+}
+
+.form-input:focus {
+  border-color: #059669;
+  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.1);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s, opacity 0.2s;
+}
+
+.btn-primary {
+  width: 100%;
+  background-color: #059669;
+  color: #FFFFFF;
+}
+
+.btn-primary:hover {
+  background-color: #047857;
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background-color: #F3F4F6;
+  color: #374151;
+}
+
+.btn-secondary:hover {
+  background-color: #E5E7EB;
+}
+
+.alert-error {
+  padding: 0.75rem 1rem;
+  background-color: #FEF2F2;
+  border: 1px solid #FECACA;
+  border-radius: 8px;
+  color: #DC2626;
+  font-size: 0.8rem;
+  margin-bottom: 1.25rem;
+}
+
+.result-card {
+  text-align: center;
+  width: 100%;
+  max-width: 420px;
+  background-color: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.result-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+}
+
+.result-icon-error {
+  background-color: #FEF2F2;
+  color: #DC2626;
+}
+
+.result-icon-success {
+  background-color: #F0FDF4;
+  color: #059669;
+}
+
+.result-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #1F2937;
+  margin: 0 0 0.5rem 0;
+}
+
+.result-description {
+  font-size: 0.85rem;
+  color: #6B7280;
+  margin: 0 0 0.25rem 0;
+  line-height: 1.5;
+}
+
+.result-hint {
+  font-size: 0.8rem;
+  color: #9CA3AF;
+  margin: 0 0 1.5rem 0;
+}
+
+.spinner {
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.polling-card {
+  text-align: center;
+  width: 100%;
+  max-width: 420px;
+  background-color: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.polling-spinner {
+  margin-bottom: 1.5rem;
+}
+
+.polling-email {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  background-color: #F9FAFB;
+  border: 1px solid #E5E7EB;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  color: #374151;
+  margin-top: 0.75rem;
+}
+
+.polling-hint {
+  font-size: 0.75rem;
+  color: #D1D5DB;
+  margin-top: 1.25rem;
+}
+
+.badge-wrapper {
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+.badge-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.badge-3d-container {
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.badge-card {
+  border-radius: 12px;
+  padding: 1.75rem 1.5rem;
+  transition: transform 0.15s ease-out;
+  background-color: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  transform-style: preserve-3d;
+}
+
+.badge-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.25rem;
+}
+
+.badge-org {
+  font-size: 0.65rem;
+  font-weight: 500;
+  color: #9CA3AF;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.badge-org-sub {
+  font-size: 0.6rem;
+  color: #D1D5DB;
+  margin-top: 2px;
+}
+
+.badge-verified {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.2rem 0.6rem;
+  background-color: #F0FDF4;
+  border-radius: 100px;
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: #059669;
+}
+
+.badge-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #F9FAFB;
+  border: 2px solid #E5E7EB;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+}
+
+.badge-avatar svg {
+  color: #9CA3AF;
+}
+
+.badge-info {
+  text-align: center;
+  margin-bottom: 1.25rem;
+}
+
+.badge-email {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #1F2937;
+  word-break: break-all;
+}
+
+.badge-folio {
+  font-size: 0.8rem;
+  color: #9CA3AF;
+  margin-top: 0.25rem;
+}
+
+.badge-divider {
+  border: none;
+  border-top: 1px solid #E5E7EB;
+  margin: 0 0 1rem 0;
+}
+
+.badge-barcode {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  margin-bottom: 0.5rem;
+}
+
+.badge-barcode-bar {
+  background-color: #1F2937;
+  border-radius: 1px;
+}
+
+.badge-serial {
+  text-align: center;
+  font-size: 0.65rem;
+  font-family: 'Courier New', monospace;
+  color: #D1D5DB;
+  letter-spacing: 0.15em;
+}
+
+.badge-hint {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #D1D5DB;
+  margin-top: 1rem;
+}
